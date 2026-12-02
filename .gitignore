@@ -4,4 +4,4 @@ private-data/
 *.sqlite
 android/
 ios/
-.expo/
+.ex
