@@ -1,0 +1,7 @@
+# FinMate
+private-data/
+*.db
+*.sqlite
+android/
+ios/
+.expo/
